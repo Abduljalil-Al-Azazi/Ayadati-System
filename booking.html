@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="احجز موعدك الطبي إلكترونياً عبر نظام عيادتي بسهولة وسرعة.">
+    <title>حجز موعد | عيادتي</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="main-header" id="mainHeader"></header>
+
+<main id="mainContent">
+
+<section class="page-header" style="background: linear-gradient(135deg, rgba(15,23,42,0.85), rgba(29,91,168,0.85)), url('images/lux-header-booking.png') center/cover no-repeat;">
+    <div class="container">
+        <h1>بوابة الحجز الطبي</h1>
+        <p>نرجو تعبئة النموذج بدقة لضمان تقديم الرعاية الأمثل لك.</p>
+    </div>
+</section>
+
+<section class="form-section">
+    <div class="container">
+        <div class="form-card fade-up">
+            <h3>نموذج حجز موعد</h3>
+            <form id="bookingForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">اسم المراجع</label>
+                        <input type="text" id="fullName" placeholder="الاسم كما هو مطابق للهوية الوطنية أو الإقامة" autocomplete="name" aria-required="true">
+                        <small class="error-message" id="nameError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" placeholder="مثال: 6112345678" autocomplete="tel" aria-required="true">
+                        <small class="error-message" id="phoneError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" placeholder="example@email.com" autocomplete="email" aria-required="true">
+                        <small class="error-message" id="emailError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">القسم الطبي</label>
+                        <select id="department" aria-required="true">
+                            <option value="">اختر القسم</option>
+                            <option value="الطب العام">الطب العام</option>
+                            <option value="طب الأسنان">طب الأسنان</option>
+                            <option value="طب الأطفال">طب الأطفال</option>
+                            <option value="التحاليل الطبية">التحاليل الطبية</option>
+                            <option value="الاستشارات الطبية">الاستشارات الطبية</option>
+                            <option value="متابعة الحالات">متابعة الحالات</option>
+                        </select>
+                        <small class="error-message" id="departmentError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="doctor">الطبيب</label>
+                        <select id="doctor" aria-required="true">
+                            <option value="">اختر الطبيب</option>
+                            <option value="د. أحمد السالم">د. أحمد السالم - استشاري طب الأسرة والمجتمع</option>
+                            <option value="د. مريم العتيبي">د. مريم العتيبي - استشارية طب الأطفال وحديثي الولادة</option>
+                            <option value="د. خالد المنصور">د. خالد المنصور - استشاري جراحة وتجميل الأسنان</option>
+                            <option value="د. سارة الناصر">د. سارة الناصر - أخصائية أولى باطنية وغدد صماء</option>
+                            <option value="د. محمد الفؤاد">د. محمد الفؤاد - استشاري علم الأمراض والمختبرات</option>
+                            <option value="د. ندى الحسن">د. ندى الحسن - أخصائية أولى نساء وتوليد</option>
+                        </select>
+                        <small class="error-message" id="doctorError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">تاريخ الموعد</label>
+                        <input type="date" id="date" aria-required="true">
+                        <small class="error-message" id="dateError" role="alert"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">وقت الموعد</label>
+                        <input type="time" id="time" aria-required="true">
+                        <small class="error-message" id="timeError" role="alert"></small>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="notes">ملاحظات إضافية</label>
+                        <textarea id="notes" rows="4" placeholder="اكتب أي ملاحظات إضافية إن وجدت"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">اعتماد الحجز الطبي</button>
+                <p id="successMessage" class="success-message" role="alert"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer" id="mainFooter"></footer>
+<script src="js/script.js"></script>
+</body>
+</html>

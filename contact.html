@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع فريق عيادتي - نسعد باستقبال استفساراتكم وملاحظاتكم.">
+    <title>تواصل معنا | عيادتي</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="main-header" id="mainHeader"></header>
+
+<main id="mainContent">
+
+<section class="page-header" style="background: linear-gradient(135deg, rgba(15,23,42,0.85), rgba(29,91,168,0.85)), url('images/lux-hero-saudi.png') center/cover no-repeat;">
+    <div class="container">
+        <h1>خدمة العناية بالمراجعين</h1>
+        <p>فريقنا مكرس لخدمتك وتلبية احتياجاتك بكل احترافية.</p>
+    </div>
+</section>
+
+<section class="contact-section">
+    <div class="container contact-grid">
+        <div class="contact-info fade-up">
+            <h3>معلومات التواصل</h3>
+            <div class="info-box">
+                <strong>📍 العنوان</strong>
+                <p>طريق الملك فهد، حي العليا، الرياض، المملكة العربية السعودية</p>
+            </div>
+            <div class="info-box">
+                <strong>📞 الهاتف</strong>
+                <p>+966 11 234 5678</p>
+            </div>
+            <div class="info-box">
+                <strong>✉ البريد الإلكتروني</strong>
+                <p>info@ayadati.com.sa</p>
+            </div>
+            <div class="info-box">
+                <strong>⏰ ساعات العمل</strong>
+                <p>السبت - الخميس: 9:00 صباحًا - 10:00 مساءً</p>
+            </div>
+        </div>
+
+        <div class="form-card fade-up">
+            <h3>أرسل رسالة</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">الاسم</label>
+                    <input type="text" id="contactName" placeholder="أدخل اسمك" autocomplete="name" aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">البريد الإلكتروني</label>
+                    <input type="email" id="contactEmail" placeholder="example@email.com" autocomplete="email" aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">الرسالة</label>
+                    <textarea id="contactMessage" rows="5" placeholder="اكتب رسالتك هنا" aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">إرسال الاستفسار</button>
+                <p id="contactSuccess" class="success-message" role="alert"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer" id="mainFooter"></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
